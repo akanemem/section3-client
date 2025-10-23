@@ -1,0 +1,33 @@
+{
+  "transactions": [
+    {
+      "id": "2",
+      "type": "expense",
+      "amount": 1200,
+      "desc": "ランチ",
+      "date": "2025-10-21"
+    },
+    {
+      "id": "146c",
+      "type": "income",
+      "desc": "給料",
+      "amount": 20000,
+      "date": "2025-10-22"
+    },
+    {
+      "id": "1761139818741",
+      "date": "2025-10-21",
+      "type": "income",
+      "amount": 900,
+      "desc": "",
+      "category": "給与"
+    },
+    {
+      "id": "6bae",
+      "type": "income",
+      "desc": "給料",
+      "amount": 90000,
+      "date": "2025-10-17"
+    }
+  ]
+}

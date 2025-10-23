@@ -1,0 +1,124 @@
+/* ===============================
+   🪄 共通インポート
+================================ */
+@import 'react-calendar/dist/Calendar.css';
+@import 'react-datepicker/dist/react-datepicker.css';
+@import "tailwindcss";
+
+/* ===============================
+   📅 React DatePicker カスタム
+================================ */
+.react-datepicker {
+  font-family: 'Noto Sans JP', 'Rounded Mplus 1c', sans-serif;
+  border: 1px solid #A593E0; /* ラベンダー */
+  border-radius: 1rem;
+  box-shadow: 0 4px 12px rgba(86, 98, 112, 0.15); /* navy影 */
+  background-color: #FFFFF3; /* ivory背景 */
+}
+
+.react-datepicker__header {
+  background-color: #E0E3DA; /* mist */
+  border-bottom: none;
+  color: #566270; /* navy文字 */
+}
+
+.react-datepicker__current-month,
+.react-datepicker-time__header,
+.react-datepicker-year-header {
+  color: #566270;
+  font-weight: 600;
+}
+
+.react-datepicker__day--selected,
+.react-datepicker__day--keyboard-selected {
+  background-color: #A593E0; /* lavender */
+  color: #FFFFF3; /* ivory文字 */
+  border-radius: 50%;
+}
+
+.react-datepicker__day:hover {
+  background-color: #8E7CD5; /* lavender hover */
+  color: #FFFFF3;
+}
+
+.react-datepicker__navigation-icon::before {
+  border-color: #566270; /* navy矢印 */
+}
+
+/* ===============================
+   🗓 React Calendar カスタム
+================================ */
+.react-calendar {
+  width: 100%;
+  border: none;
+  background: transparent;
+  font-family: 'Noto Sans JP', 'Rounded Mplus 1c', sans-serif;
+  color: #566270; /* navy */
+}
+
+/* ナビゲーションバー */
+.react-calendar__navigation {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 0.5rem;
+}
+
+.react-calendar__navigation button {
+  color: #566270;
+  background: transparent;
+  font-weight: bold;
+  border-radius: 6px;
+  padding: 0.25rem 0.5rem;
+  transition: background-color 0.2s ease;
+}
+
+.react-calendar__navigation button:hover {
+  background-color: #E0E3DA;
+}
+
+/* 日付タイル */
+.react-calendar__tile {
+  padding: 0.75rem;
+  background: transparent;
+  color: #566270;
+  border-radius: 8px;
+  transition: background-color 0.2s ease;
+}
+
+.react-calendar__tile:hover {
+  background-color: #E0E3DA;
+}
+
+.react-calendar__tile--now {
+  background-color: #A593E0;
+  color: #FFFFF3;
+  font-weight: bold;
+}
+
+.react-calendar__tile--active {
+  background-color: #566270;
+  color: #FFFFF3;
+  font-weight: bold;
+}
+
+/* ===============================
+   🧭 共通フォントとUI調整
+================================ */
+body {
+  background-color: #FFFFF3; /* ivory背景 */
+  color: #566270;
+  font-family: 'Noto Sans JP', 'Rounded Mplus 1c', sans-serif;
+}
+
+button {
+  transition: all 0.2s ease;
+}
+
+a {
+  color: #A593E0;
+  text-decoration: none;
+}
+
+a:hover {
+  color: #8E7CD5;
+}
